@@ -143,7 +143,7 @@ Durante o desenvolvimento, foram utilizados os seguintes materiais de apoio:
 - [Documentação do EF Core](https://learn.microsoft.com/ef/core)
 - Cursos da [DIO (Digital Innovation One)](https://www.dio.me/)
 - Fóruns como [Stack Overflow](https://stackoverflow.com/)
-- **ChatGPT** para conseguir aprender e relembrar o que eu sabia em menos de 1 semana
+- **ChatGPT** para conseguir aprender e relembrar o que eu sabia
 
 ---
 
